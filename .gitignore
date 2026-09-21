@@ -1,0 +1,12 @@
+hq_parquets/*
+outputs/*
+.conda/*
+logs/*
+*.pyc
+load_test_results*
+runtime/*
+CLAUDE.md
+.env
+.env.*
+__pycache__/
+data/
